@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Criar conta — FINANÇAS START</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="hero-bg">
+  <div class="app auth">
+    <div class="logo">F$</div>
+    <h1>Vem com a gente</h1>
+    <p class="sub">Sua independência financeira começa agora.</p>
+
+    <form onsubmit="return handleSignup(event)">
+      <div class="field">
+        <label for="name">Nome</label>
+        <input id="name" type="text" required placeholder="Seu primeiro nome" />
+      </div>
+      <div class="field">
+        <label for="email">E-mail</label>
+        <input id="email" type="email" required placeholder="voce@email.com" />
+      </div>
+      <div class="field">
+        <label for="password">Senha</label>
+        <input id="password" type="password" required placeholder="Crie uma senha forte" />
+      </div>
+      <button type="submit" class="btn">Criar conta</button>
+    </form>
+
+    <p class="footer-link">Já tem conta? <a href="login.html">Entrar</a></p>
+  </div>
+  <script src="assets/script.js"></script>
+</body>
+</html>

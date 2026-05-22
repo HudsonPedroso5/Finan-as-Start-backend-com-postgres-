@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transações — FINANÇAS START</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="hero-bg">
+  <div class="app">
+    <h1 style="font-size:1.125rem;font-weight:700;">Controle Financeiro</h1>
+    <p style="font-size:.75rem;color:var(--muted);margin-bottom:1.25rem;">Suas entradas e saídas</p>
+
+    <div class="summary-row">
+      <div class="card up"><small>Entradas</small><strong>R$ 230,00</strong></div>
+      <div class="card down"><small>Saídas</small><strong>R$ 146,60</strong></div>
+    </div>
+
+    <div class="stack" style="display:flex;flex-direction:column;gap:.5rem;">
+      <div class="tx-row"><span class="ico">🍔</span><div class="meta"><p>Lanche na escola</p><small>Hoje · Lanche</small></div><span class="amt">-R$ 12,50</span></div>
+      <div class="tx-row"><span class="ico">🎮</span><div class="meta"><p>Game Pass</p><small>Ontem · Jogos</small></div><span class="amt">-R$ 29,90</span></div>
+      <div class="tx-row"><span class="ico">💼</span><div class="meta"><p>Ajudei vizinho</p><small>Seg · Renda Extra</small></div><span class="amt up">+R$ 80,00</span></div>
+      <div class="tx-row"><span class="ico">🚌</span><div class="meta"><p>Ônibus</p><small>Seg · Transporte</small></div><span class="amt">-R$ 4,40</span></div>
+      <div class="tx-row"><span class="ico">🎵</span><div class="meta"><p>Spotify</p><small>Dom · Assinaturas</small></div><span class="amt">-R$ 21,90</span></div>
+      <div class="tx-row"><span class="ico">🛍️</span><div class="meta"><p>Camiseta</p><small>Sáb · Compras</small></div><span class="amt">-R$ 59,90</span></div>
+      <div class="tx-row"><span class="ico">💼</span><div class="meta"><p>Freelance</p><small>Sex · Renda Extra</small></div><span class="amt up">+R$ 150,00</span></div>
+      <div class="tx-row"><span class="ico">🍧</span><div class="meta"><p>Açaí</p><small>Sex · Lanche</small></div><span class="amt">-R$ 18,00</span></div>
+    </div>
+
+    <button class="fab" style="background: linear-gradient(135deg, var(--primary), var(--primary-2)); box-shadow: 0 0 28px rgba(139,92,246,.45);">+</button>
+  </div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html">🏠<span>Início</span></a>
+      <a href="transactions.html" class="active">💳<span>Finanças</span><span class="dot"></span></a>
+      <a href="goals.html">🎯<span>Metas</span></a>
+      <a href="learn.html">📚<span>Aprender</span></a>
+      <a href="profile.html">👤<span>Perfil</span></a>
+    </div>
+  </nav>
+  <script src="assets/script.js"></script>
+  <script>requireAuth();</script>
+</body>
+</html>

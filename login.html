@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entrar — FINANÇAS START</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="hero-bg">
+  <div class="app auth">
+    <div class="logo">F$</div>
+    <h1>Bem-vindo de volta</h1>
+    <p class="sub">Entra pra continuar sua jornada.</p>
+
+    <form onsubmit="return handleLogin(event)">
+      <div class="field">
+        <label for="email">E-mail</label>
+        <input id="email" type="email" required placeholder="voce@email.com" />
+      </div>
+      <div class="field">
+        <label for="password">Senha</label>
+        <input id="password" type="password" required placeholder="••••••••" />
+      </div>
+      <button type="submit" class="btn">Entrar</button>
+    </form>
+
+    <p class="footer-link">Não tem conta? <a href="signup.html">Criar conta</a></p>
+  </div>
+  <script src="assets/script.js"></script>
+</body>
+</html>

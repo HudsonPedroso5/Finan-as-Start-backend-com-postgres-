@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FINANÇAS START — Início</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="hero-bg">
+  <div class="app">
+    <header class="header animate">
+      <div>
+        <p class="hello">Olá de volta 👋</p>
+        <h1 id="userName">Você</h1>
+      </div>
+      <button class="icon-btn" aria-label="Notificações">🔔<span class="dot"></span></button>
+    </header>
+
+    <div class="stack">
+      <!-- Saldo -->
+      <section class="balance animate">
+        <p class="label">Saldo disponível</p>
+        <p class="amount">R$ 248,30</p>
+        <div class="row">
+          <div class="chip up"><span>Entradas</span><strong>+R$ 230,00</strong></div>
+          <div class="chip down"><span>Saídas</span><strong>-R$ 146,60</strong></div>
+        </div>
+      </section>
+
+      <!-- Quick Actions -->
+      <section class="actions animate">
+        <button class="action"><span class="ico">➕</span>Adicionar</button>
+        <button class="action"><span class="ico">📤</span>Enviar</button>
+        <button class="action"><span class="ico">🎯</span>Meta</button>
+        <button class="action"><span class="ico">📚</span>Aprender</button>
+      </section>
+
+      <!-- Missão Diária -->
+      <section class="mission animate">
+        <div class="top">
+          <div>
+            <p class="title">Missão do dia 🎯</p>
+            <small style="opacity:.85;">Registre 3 gastos hoje</small>
+          </div>
+          <span class="xp">+50 XP</span>
+        </div>
+        <div class="bar"><div style="width: 66%"></div></div>
+        <small style="opacity:.85; display:block; margin-top:.4rem;">2 de 3 concluídos</small>
+      </section>
+
+      <!-- Gráfico semanal -->
+      <section class="card animate">
+        <div class="section-title">
+          <h3>Gastos da semana</h3>
+          <span style="font-size:.75rem; color:var(--muted);">R$ 210,00</span>
+        </div>
+        <div class="chart">
+          <div class="bar" style="height: 54%"></div>
+          <div class="bar" style="height: 27%"></div>
+          <div class="bar" style="height: 81%"></div>
+          <div class="bar" style="height: 36%"></div>
+          <div class="bar today" style="height: 100%"></div>
+          <div class="bar" style="height: 63%"></div>
+          <div class="bar" style="height: 18%"></div>
+        </div>
+        <div class="chart-labels">
+          <span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span>
+        </div>
+      </section>
+
+      <!-- Transações recentes -->
+      <section class="animate">
+        <div class="section-title">
+          <h3>Últimas transações</h3>
+          <a href="transactions.html">Ver tudo</a>
+        </div>
+        <div class="stack" style="--gap:.5rem">
+          <div class="tx-row"><span class="ico">🍔</span><div class="meta"><p>Lanche na escola</p><small>Hoje · Lanche</small></div><span class="amt">-R$ 12,50</span></div>
+          <div class="tx-row"><span class="ico">🎮</span><div class="meta"><p>Game Pass</p><small>Ontem · Jogos</small></div><span class="amt">-R$ 29,90</span></div>
+          <div class="tx-row"><span class="ico">💼</span><div class="meta"><p>Ajudei vizinho</p><small>Seg · Renda Extra</small></div><span class="amt up">+R$ 80,00</span></div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="active">🏠<span>Início</span><span class="dot"></span></a>
+      <a href="transactions.html">💳<span>Finanças</span></a>
+      <a href="goals.html">🎯<span>Metas</span></a>
+      <a href="learn.html">📚<span>Aprender</span></a>
+      <a href="profile.html">👤<span>Perfil</span></a>
+    </div>
+  </nav>
+
+  <script src="assets/script.js"></script>
+  <script>requireAuth(); setUserGreeting();</script>
+</body>
+</html>

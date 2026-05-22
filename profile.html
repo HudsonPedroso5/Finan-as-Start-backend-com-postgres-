@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfil — FINANÇAS START</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="hero-bg">
+  <div class="app">
+    <div class="profile-top">
+      <div class="avatar" id="userInitial">V</div>
+      <div>
+        <h1 style="font-size:1.1rem;font-weight:700;" id="userName">Você</h1>
+        <small style="color:var(--muted);" id="userEmail">voce@email.com</small>
+        <p style="font-size:.7rem;color:var(--primary);font-weight:700;margin-top:.2rem;">Nível 7 · Wealth Architect</p>
+      </div>
+    </div>
+
+    <div class="card mission animate" style="margin-bottom:1.25rem;">
+      <div class="top">
+        <div><p class="title">XP: 1.450 / 2.000</p><small style="opacity:.85;">Falta pouco pro próximo nível!</small></div>
+        <span class="xp">🔥 12 dias</span>
+      </div>
+      <div class="bar"><div style="width:72%"></div></div>
+    </div>
+
+    <h3 style="font-size:.9rem;font-weight:600;margin-bottom:.5rem;">Suas conquistas</h3>
+    <div class="badge-grid">
+      <div class="badge"><div class="b-icon">🏆</div><p>Primeiro Login</p></div>
+      <div class="badge"><div class="b-icon">💰</div><p>R$100 Economizado</p></div>
+      <div class="badge"><div class="b-icon">🎯</div><p>Meta Conquistada</p></div>
+      <div class="badge"><div class="b-icon">🔥</div><p>7 dias seguidos</p></div>
+      <div class="badge locked"><div class="b-icon">💎</div><p>Diamante</p></div>
+      <div class="badge locked"><div class="b-icon">🚀</div><p>Investidor</p></div>
+    </div>
+
+    <button class="btn ghost" style="margin-top:1.5rem;" onclick="logout()">Sair</button>
+  </div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html">🏠<span>Início</span></a>
+      <a href="transactions.html">💳<span>Finanças</span></a>
+      <a href="goals.html">🎯<span>Metas</span></a>
+      <a href="learn.html">📚<span>Aprender</span></a>
+      <a href="profile.html" class="active">👤<span>Perfil</span><span class="dot"></span></a>
+    </div>
+  </nav>
+  <script src="assets/script.js"></script>
+  <script>requireAuth(); setUserGreeting();</script>
+</body>
+</html>

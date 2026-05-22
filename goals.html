@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Metas — FINANÇAS START</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="hero-bg">
+  <div class="app">
+    <h1 style="font-size:1.125rem;font-weight:700;">Suas Metas</h1>
+    <p style="font-size:.75rem;color:var(--muted);margin-bottom:1.25rem;">Economize e conquiste!</p>
+
+    <div class="stack" style="display:flex;flex-direction:column;gap:.75rem;">
+      <div class="card goal-row">
+        <div class="top">
+          <div class="emoji">⌨️</div>
+          <div class="meta"><p>Teclado Gamer</p><small>Faltam R$ 170,00</small></div>
+          <span class="pct">51%</span>
+        </div>
+        <div class="progress"><div style="width:51%"></div></div>
+        <div class="row-small"><span>R$ 180,00</span><span>R$ 350,00</span></div>
+      </div>
+
+      <div class="card goal-row">
+        <div class="top">
+          <div class="emoji">🎧</div>
+          <div class="meta"><p>Fone Bluetooth</p><small>Faltam R$ 110,00</small></div>
+          <span class="pct">45%</span>
+        </div>
+        <div class="progress"><div style="width:45%"></div></div>
+        <div class="row-small"><span>R$ 90,00</span><span>R$ 200,00</span></div>
+      </div>
+
+      <div class="card goal-row">
+        <div class="top">
+          <div class="emoji">📱</div>
+          <div class="meta"><p>Celular Novo</p><small>Faltam R$ 1.550,00</small></div>
+          <span class="pct">23%</span>
+        </div>
+        <div class="progress"><div style="width:23%"></div></div>
+        <div class="row-small"><span>R$ 450,00</span><span>R$ 2.000,00</span></div>
+      </div>
+    </div>
+
+    <button class="fab">+</button>
+  </div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html">🏠<span>Início</span></a>
+      <a href="transactions.html">💳<span>Finanças</span></a>
+      <a href="goals.html" class="active">🎯<span>Metas</span><span class="dot"></span></a>
+      <a href="learn.html">📚<span>Aprender</span></a>
+      <a href="profile.html">👤<span>Perfil</span></a>
+    </div>
+  </nav>
+  <script src="assets/script.js"></script>
+  <script>requireAuth();</script>
+</body>
+</html>
